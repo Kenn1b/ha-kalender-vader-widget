@@ -52,7 +52,7 @@ const SKY = "weather.smhi_home", TOMORROW = "input_text.vader_imorgon";
 
 ## Fler projekt
 
-Fler Home Assistant-grejer finns på [github.com/Kenn1b](https://github.com/Kenn1b).
+Fler Home Assistant-grejer finns på [github.com/Kenn1b](https://github.com/Kenn1b), bland annat [väderkortet med klädråd](https://github.com/Kenn1b/ha-vader-kladrad) som ger morgondagens prognos till den här widgeten.
 
 ---
 
