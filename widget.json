@@ -1,0 +1,36 @@
+{
+  "harness": "2.0",
+  "platform": "android",
+  "name": "Kalender och väder",
+  "prompt": "Kalender och väder för hemskärmen: datumring, väder från SMHI och dagens händelser från Home Assistant-kalendrar, i stil med mörk marinblå grund, stålringar och isblått sken.",
+  "look": {
+    "level": 3,
+    "style": "Date ring",
+    "manner": true,
+    "idea": "Vad händer idag, och vädret nu",
+    "hero": "Datumringen med dagens datum, vädret bredvid",
+    "archetype": "color-coded list",
+    "palette": "mörk marinblå grund, stålsilver ringar, isblått sken, gult för födelsedagar, silver för helgdagar",
+    "type": "default, 20 Bold temperatur, 15 SemiBold titlar, 13 tider och meta"
+  },
+  "hosts": [],
+  "connector": {
+    "name": "Home Assistant",
+    "tools": [
+      "ha_config_get_calendar_events",
+      "ha_get_state"
+    ]
+  },
+  "updates": [
+    {
+      "kind": "poll",
+      "origin": "inferred",
+      "minutes": 30
+    },
+    {
+      "kind": "clock",
+      "origin": "inferred",
+      "every": 1440
+    }
+  ]
+}
